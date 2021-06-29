@@ -37,10 +37,10 @@ The Data API is located within the sub-package `tiledb.data_apis`. The current v
 
 ### TensorflowTileDBSparseDataset
 ![BaseModel](https://raw.githubusercontent.com/wiki/TileDB-Inc/TileDB-ML/images/tf_datasparse.png)
-
+`TensorflowTileDBSparseDataset`: implements all functionality needed to load data from TileDB directly to the Tensorflow Data API, by employing generators using **Sparse Tensors**.
 ### TensorflowTileDBDenseDataset
 ![BaseModel](https://raw.githubusercontent.com/wiki/TileDB-Inc/TileDB-ML/images/tf_datadense.png)
-
+`TensorflowTileDBDenseDataset`: implements all functionality needed to load data from TileDB directly to the Tensorflow Data API, by employing generators using **Tensors**.
 ## Cloud
 
 ## Examples
