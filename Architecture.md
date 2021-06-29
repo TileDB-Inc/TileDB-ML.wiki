@@ -9,7 +9,6 @@ data from TileDB directly to well known ML-Frameworks such as Tensorflow, Pytorc
 
 
 ## Models
-````
 The `models` are located within `tiledb/ml/models`. The current version supports integrations for 3 of the most used and well known machine learning frameworks (`Tensorflow`, `Pytorch`, `Sklearn`) and of course this list will get bigger as the project is being developed. 
 
 ### TileDBModel
