@@ -20,5 +20,9 @@ During the next iterations we will apply a more structured design for PRs.
 When pushing to the repository, name your branches with a prefix that is likely unique to your name or username followed by `[feature/enhancement/fix/bug]`. For example, `kt/[feature/..]-[title-of-the-branch]`
 
 ## Pull Request Best Practices
-Pull requests should be as small as possible to accomplish a single, well-defined objective. We prefer multiple small pull requests over one large pull request. We also expect Pull Requests that will meet the `test coverage` standards. Mainly we prefer well tested code that will keep the test coverage statistics to the same or higher levels. For your own convenience there a specific `gh/action` output in `TILEDB-ML/CI` job so you can check the [code tested percentage](https://github.com/TileDB-Inc/TileDB-ML/runs/2961990090?check_suite_focus=true#step:8:41)
+* Pull requests should be as small as possible to accomplish a single, well-defined objective. We prefer multiple small pull requests over one large pull request. 
+
+* We also expect Pull Requests to meet the `test coverage` standards. Mainly we prefer proper tested code that will keep the test coverage statistics to the same or higher levels. For your own convenience there is a specific `gh/action` output in `TILEDB-ML/CI` job so you can check the [tested code percentage](https://github.com/TileDB-Inc/TileDB-ML/runs/2961990090?check_suite_focus=true#step:8:41)
+
+* Pull request should embody as few as possible external library requirements. It is a good principle to keep the project as self contained as we could.
 
