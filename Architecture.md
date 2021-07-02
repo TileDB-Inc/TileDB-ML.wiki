@@ -43,5 +43,33 @@ The Data API is located within the sub-package `tiledb.readers`. The current ver
 `TensorflowTileDBDenseDataset`: implements all functionality needed to load data from TileDB directly to the Tensorflow Data API, by employing generators using **Tensors**.
 ## Cloud
 
+TileDB-ML has a close connection with our TileDB-Cloud product. Thus, TileDB-ML can be used to store your models in cloud, performing this way as a model registry platform and taking advantage of all its features (e.g. Time-Travelling, Versioning, State, etc..). You can load data and models that are stored as TileDB arrays. It also enables you to run your code on `Jupyter notebooks` by creating your own machine learning UDFs. Upon release we will add further information and step-by-step guidelines on how to navigate through the UI.
+
+You can natively store and load models and data from `TileDB-Cloud` by using the cloud flavour of the project. We provide many alternative installations according the machine learning framework that you want to utilise.
+
+As mentioned in the [README.md](https://github.com/TileDB-Inc/TileDB-ML#readme)  you can install TILEDB-ML as:
+
+```
+pip install -e .[tensorflow_cloud]
+```
+
+if `tensorflow` is your preferred machine learning framework.
+
+***
+
+Then you will able to utilise the integration with TileDB-Cloud
+You can find examples of use in the form of `jupyter notebooks` under `/examples/cloud`.
+
+The general design requires to have a TileDB-Cloud, which you can easily create following the documentation's [instructions](https://docs.tiledb.com/cloud/tutorials/start-here) 
+
+After signing up you will be provided with a `TILEDB_USER_NAME` and a `TILEDB_PASSWD`
+
+Storing a model in TileDB-Cloud follows the same API calls and (thus design) as in the local store case, with the slight difference that you will need to provide a namespace and a TileDB context, which in its turn establishes the communication with TileDB Cloud.
+
+```
+tiledb_model = TensorflowKerasTileDBModel(uri=uri, namespace=TILEDB_USER_NAME, ctx=ctx, model=model)
+
+```
+
 ## Examples
 
