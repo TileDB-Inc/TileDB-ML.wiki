@@ -10,7 +10,7 @@ If you are a frequent contributor, consider adding the following `pip install pr
 
 We don't have a special format for PRs yet. However if you are a prospect contributor you are advised to follow the following steps for requesting changes. 
 
-* `Title`: [Enhancement/Feature/Fix] followed by the PR's title
+* `Title`: `[Enhancement/Feature/Fix]` followed by the PR's title
 * `Description`: A short but as detailed as possible description referring to possible issues fixed, explaining the necessity of the enhancement/feature, which the proposed changes cover.
 * `Changed Files`: The files affected by the PR. This will make easier lookup and faster code path check for your reviewer.
 
