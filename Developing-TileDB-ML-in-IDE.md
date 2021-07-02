@@ -29,7 +29,7 @@ You can activate the python environment by running the following command:
 source /path/to/new/virtual/environment/bin/activate
 ```
 
-### Install TILEDB-ML requirements
+### Install TileDB-ML requirements
 To install the dependencies of the repo follow the instructions on the [README.md](https://github.com/TileDB-Inc/TileDB-ML#readme) file
 
 ### Deactivate the virtual environment
