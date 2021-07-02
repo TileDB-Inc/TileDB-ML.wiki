@@ -22,18 +22,18 @@ The `models` are located within `tiledb/ml/models`. The current version supports
 ![BaseModel](https://raw.githubusercontent.com/wiki/TileDB-Inc/TileDB-ML/images/basemodel.png)
 `TileDBModel` is an abstract class for saving and loading machine learning models as TileDB arrays. It is a base class and is inherited by all framework-specific classes. It provides also the  ability to interact with TileDB-Cloud and store(load) models there(from there). You can find more details on the TileDB-Cloud operability in the Cloud section below.
 
-   #### `PyTorchTileDB`
+   #### `PyTorchTileDBModel`
 ![BaseModel](https://raw.githubusercontent.com/wiki/TileDB-Inc/TileDB-ML/images/pytorch_model.png)
 
-   #### `SklearnTileDB`
+   #### `SklearnTileDBModel`
 ![BaseModel](https://raw.githubusercontent.com/wiki/TileDB-Inc/TileDB-ML/images/sklearn_model.png)
 
-   #### `TensorflowTileDB`
+   #### `TensorflowTileDBModel`
 ![BaseModel](https://raw.githubusercontent.com/wiki/TileDB-Inc/TileDB-ML/images/tf_model.png)
 
-## Data API
+## Readers
 
-The Data API is located within the sub-package `tiledb.data_apis`. The current version supports again the integration with 3 maching learning frameworks. `Sklearn` integration is straight-forward since the used data can be just in `numpy` format. We provide 2 integrations for `Pytorch` and `Tensorflow`. In all frameworks we support both dense and sparse data. The dense case is straight-forward as it is the kind of data that most of us are familiar with. In addition though we also utilise the capabilities of `TileDB` to store and process efficiently sparse data. In both cases we provide a `Dataset` generator based on data, which are stored as `TileDB` arrays. These `Datasets` are in the expected format for each framework and can directly be fed to machine learning pipelines aiming either to model training or model inference. For the sparse case we also use the sparse libraries of these frameworks (Pytorch, Tensorflow), which in some cases are still under experimentation, but this way we make sure that materialization of sparse data will happen as late as possible or even not at all. This way we utilise the sparsity of data, not only for loading but also for processing.
+The Data API is located within the sub-package `tiledb.readers`. The current version supports again the integration with 3 machine learning frameworks. `Sklearn` integration is straight-forward since the used data can be just in `numpy` format. We provide 2 integrations for `Pytorch` and `Tensorflow`. In all frameworks we support both dense and sparse data. The dense case is straight-forward as it is the kind of data that most of us are familiar with. In addition though we also utilise the capabilities of `TileDB` to store and process efficiently sparse data. In both cases we provide a `Dataset` generator based on data, which are stored as `TileDB` arrays. These `Datasets` are in the expected format for each framework and can directly be fed to machine learning pipelines aiming either to model training or model inference. For the sparse case we also use the sparse libraries of these frameworks (Pytorch, Tensorflow), which in some cases are still under experimentation, but this way we make sure that materialisation of sparse data will happen as late as possible or even not at all. This way we utilise the sparsity of data, not only for loading but also for processing.
 
 ### TensorflowTileDBSparseDataset
 ![BaseModel](https://raw.githubusercontent.com/wiki/TileDB-Inc/TileDB-ML/images/tf_datasparse.png)
