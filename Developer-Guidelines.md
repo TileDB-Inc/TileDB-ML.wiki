@@ -6,7 +6,7 @@ All changes in a PR must be formatted with `flake8` version `3.8.4` and `black` 
 
 If you are a frequent contributor, consider adding the following `pip install pre-commit`. The `pre-commit-config.yaml` located under `TILEDB-ML` root will run the hooks when committing. After changes are applied you should again `git add` and `git commit` the reformatted files. 
 
-##Pull Request Annotation
+## Pull Request Annotation
 
 We don't have a special format for PRs yet. However if you are a prospect contributor you are advised to follow the following steps for requesting changes. 
 
@@ -16,7 +16,7 @@ We don't have a special format for PRs yet. However if you are a prospect contri
 
 During the next iterations we will apply a more structured design for PRs.
 
-##Branch Naming
+## Branch Naming
 When pushing to the repository, name your branches with a prefix that is likely unique to your name or username followed by `[feature/enhancement/fix/bug]`. For example, `kt/[feature/..]-[title-of-the-branch]`
 
 ## Pull Request Best Practices
